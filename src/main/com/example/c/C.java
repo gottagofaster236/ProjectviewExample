@@ -1,5 +1,9 @@
 package com.example.c;
 
-public class C {
+import d.D;
 
+public class C {
+    public D getD() {
+        return null;
+    }
 }

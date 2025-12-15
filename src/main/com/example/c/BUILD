@@ -8,4 +8,5 @@ java_library(
     visibility = [
         "//visibility:public",
     ],
+    deps = ["//src/main/com/example/d:D"],
 )
