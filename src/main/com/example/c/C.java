@@ -1,9 +1,9 @@
 package com.example.c;
 
-import d.D;
+//import d.D;
 
 public class C {
-    public D getD() {
-        return null;
-    }
+   // public D getD() {
+     //   return null;
+   // }
 }

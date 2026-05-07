@@ -5,6 +5,6 @@ import com.example.b.B;
 public class A {
     public void usesB() {
         B b = null;
-        b.getC();
+        var c = b.getC();  // Compiles because var
     }
 }
